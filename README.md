@@ -11,11 +11,6 @@ SDE @ Up.p.
 
 <br>
 
-## Skills
-![Skills](https://skills.syvixor.com/api/icons?i=html,css,c,cpp,js,ts,react,tailwind,mysql,expo,docker,figma)
-
-<br>
-
 ## GitHub Stats
 <div>
   <p align="center">
