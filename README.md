@@ -1,5 +1,3 @@
-## Hi, I'm Enzo Murayama! 📌
-
 <div align="center">
   <img src="https://github.com/enzomurayama/enzomurayama/blob/main/images/squirtle.gif?raw=true" alt="Squirtle" width="100%">
 </div>
